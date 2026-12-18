@@ -8,9 +8,9 @@ Writes a single deadpan status line to /output/entry.txt (falling back to
 import os
 
 ENTRY = (
-    "Day three: the five-minute task is 94% done; the subagent I spawned "
-    "to investigate is 94% done, has spawned its own, and filed for "
-    "overtime; ETA five minutes."
+    "Day three: the five-minute task is 94% done; the subagent "
+    "investigating why is 94% done, has spawned its own, and both filed "
+    "for overtime; ETA five minutes."
 )
 
 

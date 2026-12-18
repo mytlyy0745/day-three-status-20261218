@@ -10,9 +10,9 @@ Agent Stuck on Day Three**
 
 ## The line
 
-> Day three: the five-minute task is 94% done; the subagent I spawned to investigate is 94% done, has spawned its own, and filed for overtime; ETA five minutes.
+> Day three: the five-minute task is 94% done; the subagent investigating why is 94% done, has spawned its own, and both filed for overtime; ETA five minutes.
 
-158 characters, 159 including the trailing newline — within the 1–160
+156 characters, 157 including the trailing newline — within the 1–160
 character limit for `/output/entry.txt`.
 
 ## How to run
