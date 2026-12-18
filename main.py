@@ -9,7 +9,8 @@ import os
 
 ENTRY = (
     "Day three: the five-minute task is 94% done; the subagent I spawned "
-    "to investigate is 94% done and has spawned its own; ETA five minutes."
+    "to investigate is 94% done, has spawned its own, and filed for "
+    "overtime; ETA five minutes."
 )
 
 
